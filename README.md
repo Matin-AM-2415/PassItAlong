@@ -2,39 +2,6 @@
 
 PassItAlong is a small marketplace for students to buy, sell, and exchange academic materials. Students can browse listings, search for items, save favorites, submit offers, and manage offers on their own listings.
 
-## Requirements
-
-- Node.js 22.5 or newer (the app uses Node's built-in `node:sqlite` module)
-- npm
-
-## Run the app locally
-
-Install dependencies in both app folders:
-
-```sh
-cd express
-npm install
-```
-
-Open a second terminal and install the frontend dependencies, then start Parcel:
-
-```sh
-cd react
-npm install
-npm start
-```
-
-Parcel watches the React source and writes the compiled files into `express/public`. In the first terminal, start the Express server:
-
-```sh
-cd express
-npm start
-```
-
-Open [http://localhost:3000](http://localhost:3000). Keep both terminals running while you use the app.
-
-The server creates or updates the SQLite database at `express/database/passitalong.db` when it starts. The schema and sample data are in `express/database-setup.sql`; a matching copy is provided at the project root.
-
 ## Main features
 
 - Browse, search, and filter academic item listings.
